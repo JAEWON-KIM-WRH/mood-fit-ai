@@ -6,7 +6,7 @@
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-Face%20Mesh-green.svg)](https://mediapipe.dev)
 [![Streamlit](https://img.shields.io/badge/Streamlit-App-brightgreen.svg)](https://streamlit.io)
 
-> AI가 실제 얼굴 랜드마크를 분석하여 당신만의 무드를 찾아드립니다 ✨
+> AI가 실제 얼굴 이미지를 분석하여 당신만의 무드를 찾아드립니다 ✨
 
 ---
 
